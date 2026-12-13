@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VIZOLVE — We Solve. You Scale.</title>
+<meta name="description" content="VIZOLVE is an independent innovation studio blending data intelligence, software engineering, growth and business transformation.">
+<meta name="theme-color" content="#070908">
+<meta property="og:title" content="VIZOLVE — We Solve. You Scale.">
+<meta property="og:description" content="Strategy, intelligence and technology—converging to solve what matters and scale what works.">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#070908;--fg:#f4f5ef;--muted:#a0a49a;--lime:#c7ff35;--line:#292e27}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font-family:Inter,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+#particles{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.hero:after{content:"";position:absolute;inset:-25%;z-index:-1;pointer-events:none;background:conic-gradient(from 0deg at 72% 48%,transparent 0deg,#b6ff2510 45deg,transparent 100deg,#a855f710 155deg,transparent 230deg);animation:ambientSpin 24s linear infinite}
+@keyframes ambientSpin{to{transform:rotate(360deg)}}
+.hero-copy{animation:heroEntrance 1.2s cubic-bezier(.2,.75,.2,1) both}
+@keyframes heroEntrance{from{opacity:0;transform:translateY(38px);filter:blur(8px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+.brand svg{filter:drop-shadow(0 0 8px #c7ff3522);animation:logoGlow 4s ease-in-out infinite}
+@keyframes logoGlow{50%{filter:drop-shadow(0 0 13px #c7ff3555)}}
+.cta{animation:ctaPulse 3.5s ease-in-out infinite}
+@keyframes ctaPulse{50%{box-shadow:0 0 24px #c7ff3525}}
+
+header{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:22px 5.5%;border-bottom:1px solid #ffffff12}
+.brand{width:210px;height:65px;display:flex;align-items:center}.brand svg{width:100%;height:100%;overflow:visible}
+.nav{display:flex;gap:30px;font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:#c4c7bd}.nav a:hover{color:var(--lime)}
+.pill{border:1px solid #a9d82e;background:transparent;color:var(--fg);border-radius:40px;padding:12px 20px;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;transition:.25s}.pill:hover{background:var(--lime);color:#080908;box-shadow:0 0 30px #c7ff3530}
+.hero{min-height:740px;height:94vh;max-height:980px;position:relative;display:flex;align-items:center;padding:130px 6% 75px;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 76% 46%,#b5ff2616,transparent 36%),linear-gradient(90deg,#070908 0%,#070908e8 38%,#07090845 100%)}
+.hero-copy{max-width:790px}.eyebrow,.kicker{color:var(--lime);font-size:10px;letter-spacing:2.6px;text-transform:uppercase;display:flex;gap:12px;align-items:center;margin-bottom:26px}.eyebrow:before{content:"";width:25px;height:1px;background:var(--lime)}
+h1{font-size:clamp(60px,9.6vw,136px);font-weight:850;line-height:.84;letter-spacing:-.09em;margin:0;text-transform:uppercase}h1 .outline{color:transparent;-webkit-text-stroke:1px #e5e8dd}h1 .lime{color:var(--lime)}
+.intro{display:flex;align-items:center;gap:35px;margin-top:35px;max-width:650px}.intro p{font-size:14px;line-height:1.8;color:var(--muted);max-width:340px}.cta{display:inline-flex;align-items:center;gap:22px;background:var(--lime);color:#080908;padding:15px 20px;border-radius:30px;font-size:10px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;white-space:nowrap;transition:.25s}.cta:hover{transform:translateY(-3px);box-shadow:0 8px 30px #c7ff3530}
+.scrollhint{position:absolute;bottom:35px;left:6%;display:flex;gap:12px;align-items:center;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#8e9388}.scrollhint:before{content:"";height:30px;width:1px;background:linear-gradient(var(--lime),transparent)}
+.ticker{border-block:1px solid var(--line);background:#0b0d0b;overflow:hidden;white-space:nowrap;padding:18px 0}.track{display:inline-flex;gap:28px;align-items:center;animation:marquee 25s linear infinite;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#b7bbb0}.track b{color:var(--lime);font-size:18px}@keyframes marquee{to{transform:translateX(-50%)}}
+section.content{padding:105px 6%}.head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:45px}.kicker{margin-bottom:18px}h2{font-size:clamp(38px,6.5vw,78px);letter-spacing:-.075em;line-height:.93;margin:0} .head p{max-width:300px;color:var(--muted);font-size:13px;line-height:1.8}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.service{border:1px solid #292e27;background:linear-gradient(145deg,#141713,#090b09);min-height:280px;padding:24px;position:relative;overflow:hidden;transition:.35s;transform-style:preserve-3d}.service:hover{border-color:#a6d638;transform:translateY(-7px)}.service:after{content:"";position:absolute;right:-65px;bottom:-65px;width:170px;height:170px;border-radius:50%;background:#c7ff3510;filter:blur(35px)}.num{font-size:9px;letter-spacing:1.5px;color:#858a7e}.symbol{color:var(--lime);font-size:31px;margin:32px 0 18px}.service h3{font-size:20px;letter-spacing:-.7px;margin:0 0 10px}.service p{font-size:12px;color:#9da196;line-height:1.75;margin:0}
+.manifesto{padding:90px 6%;background:var(--lime);color:#090a08;position:relative}.manifesto .kicker{color:#3b4b17}.manifesto h2{font-size:clamp(48px,8.5vw,105px);max-width:1100px;line-height:.9}.manifesto em{font-style:normal;color:transparent;-webkit-text-stroke:1.5px #090a08}
+.projects{display:grid;grid-template-columns:1.15fr .85fr;gap:14px}.project{min-height:390px;position:relative;overflow:hidden;border:1px solid #2a2e28;background:#101310;padding:25px;display:flex;flex-direction:column;justify-content:space-between;transition:.3s}.project:hover{border-color:#a6d638;transform:translateY(-4px)}.project.big{min-height:510px}.tag{font-size:9px;letter-spacing:1.7px;text-transform:uppercase;color:#a9ada3}.project h3{font-size:clamp(28px,4.2vw,53px);line-height:.94;letter-spacing:-.07em;margin:0;position:relative;z-index:1}.project h3 span{color:var(--lime)}.bottom{display:flex;align-items:end;justify-content:space-between;gap:20px;z-index:1}.bottom p{max-width:260px;color:#a0a49a;font-size:11px;line-height:1.7}.round{border:1px solid #c7ff3560;border-radius:50%;width:40px;height:40px;display:grid;place-items:center;color:var(--lime)}
+.bars{position:absolute;inset:12% 6% 20%;display:flex;align-items:center;justify-content:center;gap:12px;transform:perspective(600px) rotateY(-18deg)}.bars i{width:12%;height:var(--h);background:linear-gradient(0deg,#c7ff35,#c7ff3510);border:1px solid #c7ff3540;animation:bar 2.7s ease-in-out infinite alternate}.bars i:nth-child(2n){animation-delay:.6s}@keyframes bar{to{transform:scaleY(.65);opacity:.55}}
+.orbit{position:absolute;inset:0;display:grid;place-items:center}.orbit .ring{position:absolute;border:1px solid #c7ff3535;border-radius:50%;width:220px;height:220px;transform:rotateX(65deg);animation:spin 12s linear infinite}.orbit .ring:nth-child(2){width:310px;height:310px;animation-direction:reverse}.orbit .ring:nth-child(3){width:390px;height:390px}.orbit .ring:before{content:"";position:absolute;top:50%;left:6%;width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 15px var(--lime)}.core{width:85px;height:85px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#f4ffc9,#c7ff35 35%,#3e590a);box-shadow:0 0 80px #c7ff3540;animation:pulse 3s ease-in-out infinite}@keyframes spin{to{transform:rotateX(65deg) rotateZ(360deg)}}@keyframes pulse{50%{transform:scale(1.12);box-shadow:0 0 100px #c7ff3560}}
+.contact{border-top:1px solid var(--line);padding:95px 6% 30px}.contact h2{font-size:clamp(58px,10vw,125px);line-height:.85}.contact h2 span{color:var(--lime)}.contact-row{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-top:38px}.contact-row p{max-width:350px;color:var(--muted);font-size:13px;line-height:1.8}.footer{border-top:1px solid var(--line);margin-top:80px;padding-top:22px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:9px;letter-spacing:1.4px;color:#777c71}.footer strong{color:#f4f5ef}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .75s,transform .75s}.reveal.show{opacity:1;transform:none}
+#menuPanel{position:fixed;inset:0;background:#070908f7;z-index:20;display:none;flex-direction:column;align-items:center;justify-content:center;gap:20px}#menuPanel.open{display:flex}#menuPanel a{font-size:clamp(35px,7vw,75px);font-weight:800;letter-spacing:-.07em}#menuPanel a:hover{color:var(--lime)}#closeMenu{position:absolute;top:25px;right:5.5%;border:1px solid #555;background:transparent;border-radius:50%;width:44px;height:44px;font-size:24px}
+@media(max-width:800px){.nav{display:none}.hero{height:auto;min-height:680px;padding-top:105px}.hero:before{background:linear-gradient(90deg,#070908e8,#07090878)}.intro,.head,.contact-row{align-items:start;flex-direction:column}.services{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr}.project.big{min-height:430px}.manifesto{padding-block:75px}}
+@media(max-width:480px){.brand{width:170px}.services{grid-template-columns:1fr}.service{min-height:225px}.hero{padding-inline:5%}section.content{padding:75px 5%}.intro{gap:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top" aria-label="VIZOLVE home">
+<!-- Wordmark integrated into a wand: wand shaft sweeps under and through the word, star tip above the final letters. No registered mark. -->
+<svg viewBox="0 0 320 95" role="img" aria-label="VIZOLVE wordmark with tiny magic stars">
+<text x="38" y="57" font-family="Arial,sans-serif" font-size="43" font-weight="900" letter-spacing="-3" fill="#f4f5ef">VIZOLVE</text>
+<!-- Tiny understated stars clustered above-left, just before the wordmark -->
+<g fill="#c7ff35">
+<path d="M13 17 L15 22.5 L20.5 24.5 L15 26.5 L13 32 L11 26.5 L5.5 24.5 L11 22.5Z"/>
+<path d="M25 9 L26.3 12.5 L29.8 13.8 L26.3 15.1 L25 18.6 L23.7 15.1 L20.2 13.8 L23.7 12.5Z"/>
+<path d="M27 28 L28 30.5 L30.5 31.5 L28 32.5 L27 35 L26 32.5 L23.5 31.5 L26 30.5Z"/>
+<path d="M5 37 L5.8 39 L7.8 39.8 L5.8 40.6 L5 42.6 L4.2 40.6 L2.2 39.8 L4.2 39Z"/>
+<path d="M20 40 L20.7 41.7 L22.4 42.4 L20.7 43.1 L20 44.8 L19.3 43.1 L17.6 42.4 L19.3 41.7Z"/>
+</g>
+</svg></a>
+<nav class="nav"><a href="#services">Capabilities</a><a href="#work">Selected work</a><a href="#manifesto">Philosophy</a></nav>
+<button class="pill" id="menuBtn" aria-label="Open navigation menu" aria-controls="menuPanel" aria-expanded="false">Explore ↗</button>
+</header>
+<div id="menuPanel"><button id="closeMenu" aria-label="Close navigation menu">×</button><a href="#services">Capabilities ↗</a><a href="#work">Selected work ↗</a><a href="#manifesto">Philosophy ↗</a><a href="#contact">Start a project ↗</a></div>
+<main id="top">
+<section class="hero"><canvas id="particles"></canvas><div class="hero-copy">
+<div class="eyebrow">Independent innovation studio · India / Worldwide</div>
+<h1>We don't<br><span class="outline">follow</span> the<br><span class="lime">future.</span></h1>
+<div class="intro"><p>We engineer it. Strategy, intelligence and technology—converging to solve what matters and scale what works.</p><a class="cta" href="#contact">Build what's next <span>↗</span></a></div>
+</div><div class="scrollhint">Scroll to explore</div></section>
+<div class="ticker"><div class="track">DATA INTELLIGENCE <b>✳</b> SOFTWARE ENGINEERING <b>✳</b> GROWTH SYSTEMS <b>✳</b> BUSINESS TRANSFORMATION <b>✳</b> DATA INTELLIGENCE <b>✳</b> SOFTWARE ENGINEERING <b>✳</b> GROWTH SYSTEMS <b>✳</b> BUSINESS TRANSFORMATION <b>✳</b></div></div>
+<section class="content" id="services"><div class="head reveal"><div><div class="kicker">01 / What we do</div><h2>Complexity is our<br><span style="color:var(--lime)">raw material.</span></h2></div><p>We turn business challenges into intelligent systems, digital products and measurable momentum.</p></div>
+<div class="services">
+<article class="service reveal"><div class="num">01 / INTELLIGENCE</div><div class="symbol">⌘</div><h3>Data & Analytics</h3><p>Turn scattered data into sharp decisions. Analytics, BI, automation and AI-powered intelligence.</p></article>
+<article class="service reveal"><div class="num">02 / ENGINEERING</div><div class="symbol">⟁</div><h3>Technology & Software</h3><p>Purpose-built digital products, scalable applications and systems that work beyond the demo.</p></article>
+<article class="service reveal"><div class="num">03 / GROWTH</div><div class="symbol">↗</div><h3>Digital & Growth</h3><p>Brand experiences, performance strategy and digital ecosystems engineered for traction.</p></article>
+<article class="service reveal"><div class="num">04 / TRANSFORMATION</div><div class="symbol">◈</div><h3>Business Solutions</h3><p>Reimagine operations, streamline workflows and make your business run with greater precision.</p></article>
+</div></section>
+<section class="manifesto" id="manifesto"><div class="kicker">02 / The VIZOLVE mindset</div><h2 class="reveal">The world doesn't need more <em>noise.</em><br>It needs better <em>solutions.</em></h2></section>
+<section class="content" id="work"><div class="head reveal"><div><div class="kicker">03 / Experiments & possibilities</div><h2>Proof of<br><span style="color:var(--lime)">what's possible.</span></h2></div><p>Concept directions for the kinds of challenges we love to take on. The work starts with a question.</p></div>
+<div class="projects">
+<article class="project big reveal"><div class="bars"><i style="--h:32%"></i><i style="--h:48%"></i><i style="--h:75%"></i><i style="--h:55%"></i><i style="--h:95%"></i><i style="--h:67%"></i><i style="--h:83%"></i></div><div class="tag">Concept / Decision intelligence</div><div class="bottom"><div><h3>From data<br>to <span>decisions.</span></h3><p>An intelligence layer that makes complex business signals visible, actionable and alive.</p></div><div class="round">↗</div></div></article>
+<article class="project reveal"><div class="orbit"><div class="ring"></div><div class="ring"></div><div class="ring"></div><div class="core"></div></div><div class="tag">Concept / AI systems</div><div class="bottom"><div><h3>Systems that<br><span>think ahead.</span></h3><p>Human-centered automation designed to reduce friction and amplify outcomes.</p></div><div class="round">↗</div></div></article>
+</div></section>
+<section class="contact" id="contact"><div class="kicker">04 / Your next move</div><h2>Have a problem?<br><span>Good.</span></h2><div class="contact-row"><p>Bring us the messy, ambitious, complicated thing. We’ll find the signal, shape the solution and build the way forward.</p><a class="cta" href="mailto:hello@vizolve.com">Start a conversation ↗</a></div><div class="footer"><strong>VIZOLVE</strong><span>WE SOLVE. YOU SCALE.</span><span>INDEPENDENT BY DESIGN · © 2026</span></div></section>
+</main>
+<script>
+(()=>{const c=document.querySelector('#particles'),ctx=c.getContext('2d');let w,h,pts=[],pointer={x:-999,y:-999};function resize(){w=c.width=c.offsetWidth;h=c.height=c.offsetHeight;pts=Array.from({length:Math.min(125,Math.floor(w/8))},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:Math.random()*1.4+.4}));}function draw(){ctx.clearRect(0,0,w,h);for(let i=0;i<pts.length;i++){let p=pts[i];p.x+=p.vx;p.y+=p.vy;
+let dx=p.x-pointer.x,dy=p.y-pointer.y,dist=Math.hypot(dx,dy);
+if(dist<155&&dist>0){p.x+=dx/dist*.75;p.y+=dy/dist*.75;}
+if(p.x<0)p.x=w;if(p.x>w)p.x=0;if(p.y<0)p.y=h;if(p.y>h)p.y=0;
+ctx.fillStyle=dist<155?'#f3ffd0':'#c7ff35';ctx.globalAlpha=dist<155?.95:.48;ctx.beginPath();ctx.arc(p.x,p.y,p.r+(dist<155?1.1:0),0,Math.PI*2);ctx.fill();
+for(let j=i+1;j<pts.length;j++){let q=pts[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<115){ctx.strokeStyle='#c7ff35';ctx.globalAlpha=(1-d/115)*.23;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke();}}
+}ctx.globalAlpha=1;requestAnimationFrame(draw)}resize();draw();window.addEventListener('resize',resize);
+document.querySelector('.hero').addEventListener('mousemove',e=>{let r=c.getBoundingClientRect();pointer.x=e.clientX-r.left;pointer.y=e.clientY-r.top;});
+document.querySelector('.hero').addEventListener('mouseleave',()=>{pointer.x=-999;pointer.y=-999;});
+
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const idx=Array.from(e.target.parentElement.children).indexOf(e.target);e.target.style.transitionDelay=((idx%4)*110)+'ms';e.target.classList.add('show');obs.unobserve(e.target)}}),{threshold:.10});document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+document.querySelectorAll('.service').forEach(card=>{card.addEventListener('mousemove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform=`translateY(-8px) perspective(700px) rotateX(${-y*7}deg) rotateY(${x*7}deg)`});card.addEventListener('mouseleave',()=>card.style.transform='')});
+const panel=document.querySelector('#menuPanel'),menuBtn=document.querySelector('#menuBtn');const closePanel=()=>{panel.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')};menuBtn.onclick=()=>{panel.classList.add('open');menuBtn.setAttribute('aria-expanded','true')};document.querySelector('#closeMenu').onclick=closePanel;panel.querySelectorAll('a').forEach(a=>a.onclick=closePanel);document.addEventListener('keydown',e=>{if(e.key==='Escape')closePanel()});
+})();
+</script>
+</body></html>
